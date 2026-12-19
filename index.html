@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Techtalks Uploader — Official App Home</title>
+  <style>
+    :root { --bg: #faf8f2; --ink: #1a1a1a; --muted: #555; --accent: #ec4338; --card: #ffffff; --border: #e5e0d5; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 48px 24px 64px; }
+    header { border-bottom: 2px solid var(--border); padding-bottom: 24px; margin-bottom: 32px; }
+    .badge { display: inline-block; background: #fde9e7; color: var(--accent); font-weight: 600; font-size: 13px; padding: 4px 10px; border-radius: 999px; margin-bottom: 12px; }
+    h1 { margin: 0 0 8px; font-size: 34px; letter-spacing: -0.02em; }
+    .subtitle { margin: 0; color: var(--muted); font-size: 17px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 24px 28px; margin-bottom: 20px; }
+    h2 { margin-top: 0; font-size: 20px; }
+    ul { padding-left: 20px; margin: 10px 0 0; }
+    li { margin-bottom: 8px; }
+    a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+    footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 14px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; }
+    .links { display: flex; gap: 18px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="badge">YouTube Data API v3 Desktop Tool</span>
+      <h1>Techtalks Uploader</h1>
+      <p class="subtitle">Local desktop publishing assistant for uploading original Vietnamese educational videos to the TechTalks Review YouTube channel.</p>
+    </header>
+
+    <section class="card">
+      <h2>What Techtalks Uploader Does</h2>
+      <p><strong>Techtalks Uploader</strong> is a personal desktop automation utility used by the creator of the <strong>TechTalks Review</strong> YouTube channel to streamline video publishing directly from their local computer.</p>
+      <ul>
+        <li>Uploads locally rendered original MP4 videos (technology, personal finance, psychology, and product reviews) to the authenticated owner's YouTube channel.</li>
+        <li>Sets video titles, descriptions, tags, language metadata, privacy status, and custom thumbnails.</li>
+        <li>Reads basic channel information (channel title and ID) strictly to verify that uploads target the intended channel before publishing.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Google API Permissions Used</h2>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/youtube.upload</code> — Used solely to upload creator-authored videos and thumbnails to the authenticated YouTube channel.</li>
+        <li><code>https://www.googleapis.com/auth/youtube.readonly</code> — Used solely to verify the authenticated YouTube channel identity before uploading.</li>
+      </ul>
+      <p>All OAuth tokens are stored locally on the creator's device. No data is collected, shared with third parties, or uploaded to external servers.</p>
+    </section>
+
+    <section class="card">
+      <h2>Legal &amp; Contact</h2>
+      <p>Please review our <a href="./privacy.html">Privacy Policy</a> and <a href="./terms.html">Terms of Service</a>.</p>
+      <p>Developer contact: <a href="mailto:kinectanubis@gmail.com">kinectanubis@gmail.com</a></p>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Techtalks Uploader</span>
+      <div class="links">
+        <a href="./index.html">Home</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
